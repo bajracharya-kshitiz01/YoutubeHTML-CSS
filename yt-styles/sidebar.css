@@ -1,0 +1,78 @@
+.sidebar{
+  transition: all 1s;
+}
+@media (max-width: 1200px) {
+  .sidebar {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    background-color: white;
+    width: 72px;
+    z-index: 200;
+    padding-top: 5px;
+  }
+
+  .sidebar-container {
+    height: 74px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+  }
+
+  .sidebar-container:hover {
+    background-color: rgb(235, 235, 235);
+  }
+
+  .sidebar-container img {
+    height: 24px;
+    margin-bottom: 4px;
+  }
+
+  .sidebar-container div {
+    font-family: Roboto, Arial;
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 1200.1px) {
+  .sidebar {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    background-color: white;
+    width: 240px;
+    z-index: 200;
+    padding-top: 13px;
+  }
+
+  .sidebar-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 8px 24px;
+  }
+
+  .sidebar-container:hover {
+    background-color: rgb(235, 235, 235);
+  }
+
+  .sidebar-container img {
+    height: 24px;
+    margin-right: 24px;
+  }
+
+  .sidebar-container div {
+    font-family: Roboto, Arial;
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 1200.1px) {
+  body {
+    margin-left: 168px;
+  }
+}
